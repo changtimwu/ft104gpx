@@ -1,5 +1,7 @@
 # Formosa Trail 104K – GPX with waypoints
 
+English · [中文](README.zh-TW.md)
+
 The official Formosa Trail 2025 104K GPX (`FT104.gpx`) is only a bare track: it has no checkpoints, cutoffs or turn information.
 Official course info (map, GPX, checkpoints, cutoffs): **[Formosa Trail – Course 賽道](https://formosatrail.com/zh/course/)**.
 
